@@ -1,0 +1,606 @@
+body {
+    background-color: rgb(233, 230, 230);
+}
+
+button.logo {
+    color: white;
+    background-color: orangered;
+    position: relative;
+
+}
+
+button.logo:hover {
+    color: black;
+}
+
+#bed {
+    color: white;
+}
+
+#bed:hover {
+    color: black;
+}
+
+button:hover {
+    background-color: rgb(199, 196, 196);
+}
+
+button {
+    width: 100px;
+    height: 40px;
+    font-size: 17px;
+    border: none;
+    color: rgb(24, 23, 23);
+}
+
+button.right {
+    position: relative;
+    left: 1000px;
+}
+
+div.top {
+    position: absolute;
+    top: 300px;
+    left: 15px;
+    background-color: white;
+    width: 750px;
+    height: 300px;
+}
+
+#bigbed {
+    color: white;
+    font-size: 30px;
+    position: relative;
+    left: -15px;
+}
+
+div.t {
+    position: relative;
+    top: -25px;
+    height: 70px;
+    width: 750px;
+    background-color: orangered;
+}
+
+h2 {
+    color: white;
+    position: relative;
+    left: 60px;
+    top: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 30px;
+    font-weight: normal;
+}
+
+input.u {
+    width: 350px;
+    height: 40px;
+
+}
+
+input.uu {
+    width: 350px;
+    height: 40px;
+    margin-left: 10px;
+}
+
+.off {
+    width: 230px;
+    height: 40px;
+    margin-left: 10px;
+}
+
+
+
+input.v1 {
+    width: 350px;
+    height: 40px;
+    position: absolute;
+    left: 380px;
+    top: 110px;
+
+}
+
+input.v2 {
+    width: 350px;
+    height: 40px;
+    position: absolute;
+    left: 15px;
+    top: 190px;
+}
+
+
+input.v3 {
+    width: 350px;
+    height: 40px;
+    position: absolute;
+    left: 380px;
+    top: 190px;
+}
+
+button.v4 {
+    width: 200px;
+    height: 40px;
+    position: absolute;
+    top: 250px;
+    left: 20px;
+    background-color: rgb(119, 116, 116);
+    color: white;
+
+}
+
+.v4:hover {
+    background-color: rgb(199, 196, 196);
+}
+
+
+div.i {
+    position: relative;
+    left: 15px;
+    top: -5px;
+}
+
+span.o {
+    position: relative;
+    left: 380px;
+    top: -70px;
+}
+
+span.p {
+    position: relative;
+    left: 15px;
+    top: -4px;
+}
+
+span.a {
+    position: relative;
+    left: 380px;
+    top: -25px;
+}
+
+
+
+button.d {
+    width: 200px;
+    height: 40px;
+    color: white;
+    background-color: grey;
+    margin-left: 10px;
+}
+
+button.d:hover {
+    background-color: rgb(199, 196, 196);
+}
+
+p.head {
+    font-size: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(41, 40, 40);
+}
+
+button.d {
+    width: 250px;
+    height: 45px;
+    color: white;
+    background-color: rgb(7, 7, 7);
+}
+
+div.single {
+    background-color: white;
+    width: 500px;
+    height: 640px;
+    margin-top: 20px;
+}
+
+p.c {
+    font-size: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: normal;
+}
+
+p.cc {
+    color: rgb(102, 101, 101);
+    font-size: 20px;
+}
+
+.c,
+.cc,
+.ccc,
+.cccc,
+.form1,
+.forms2,
+.left,
+.choose,
+.choosecenter {
+    margin-left: 10px;
+}
+
+button.choose {
+    position: relative;
+    left: 2px;
+    width: 450px;
+    height: 40px;
+    color: white;
+    text-align: center;
+    background-color: black;
+    margin-top: 27px;
+}
+
+button.choosecenter {
+    position: relative;
+    left: 2px;
+    width: 450px;
+    height: 40px;
+    color: white;
+    text-align: center;
+    background-color: black;
+    margin-top: 45px;
+}
+
+button.choose:hover {
+    background-color: rgb(199, 196, 196);
+}
+
+button.choosecenter:hover {
+    background-color: rgb(199, 196, 196);
+}
+
+div.double {
+    position: absolute;
+    left: 530px;
+    top: 1165px;
+    background-color: white;
+    width: 500px;
+    height: 640px;
+}
+
+div.deluxe {
+    position: absolute;
+    left: 1050px;
+    top: 1160px;
+    background-color: white;
+    width: 500px;
+    height: 640px;
+}
+
+#text {
+    line-height: 25px;
+}
+
+#one {
+    font-size: 30px;
+}
+
+#two {
+    font-size: 16px;
+    font-weight: 10px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(67, 66, 66);
+}
+
+img.street {
+    width: 960px;
+    height: 600px;
+    position: relative;
+    left: 550px;
+    top: -330px;
+
+}
+
+div.details {
+    width: 1000px;
+    height: 50px;
+    position: absolute;
+    top: 2500px;
+
+}
+
+#first {
+    position: absolute;
+    left: 170px;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 10px;
+    color: rgb(59, 58, 58);
+
+}
+
+#sec {
+    position: absolute;
+    left: 650px;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 10px;
+    color: rgb(59, 58, 58);
+
+}
+
+#thir {
+    position: absolute;
+    left: 1200px;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 10px;
+    color: rgb(59, 58, 58);
+
+}
+
+#four {
+    position: absolute;
+    left: 1230px;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 10px;
+    color: rgb(59, 58, 58);
+}
+
+#orange1,
+#orange2,
+#orange3 {
+    color: orangered;
+    width: 30px;
+}
+
+.check1 {
+    position: absolute;
+    left: 15px;
+    top: 1080px;
+
+}
+
+.check2 {
+    position: absolute;
+    left: 380px;
+    top: 1080px
+}
+
+.adults {
+    position: absolute;
+    left: 750px;
+    top: 1080px
+}
+
+.kids {
+    position: absolute;
+    left: 1000px;
+    top: 1080px;
+}
+
+.search {
+    position: absolute;
+    left: 1250px;
+    top: 1080px
+}
+
+.forms1 {
+    position: absolute;
+    left: 5px;
+    top: 525px;
+}
+
+.oranged {
+    width: 1450px;
+    color: white;
+    background-color: #f44336;
+    height: 30px;
+    padding: 50px;
+    font-size: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    position: absolute;
+    top: 2600px;
+}
+
+#or {
+    color: #fff;
+    background-color: #f57048;
+    width: 30px;
+    height: 30px;
+}
+
+.hotel {
+    font-size: 30px;
+    color: rgb(82, 82, 82);
+}
+
+.yes {
+    font-size: 20px;
+    color: rgb(82, 82, 82);
+}
+
+.cinq {
+    color: white;
+    position: absolute;
+    top: 3500px;
+    font-size: 20px;
+    left: 20px;
+}
+
+.newyork {
+    position: absolute;
+    left: 820px;
+    width: 350px;
+    height: 300px;
+}
+
+.new {
+    color: white;
+    position: absolute;
+    top: 3200px;
+    font-size: 20px;
+    left: 830px;
+}
+
+.imgpisa {
+    height: 300px;
+    width: 360px;
+}
+
+.pisa {
+    color: white;
+    position: absolute;
+    top: 3500px;
+    font-size: 20px;
+    left: 840px;
+
+}
+
+.sanf {
+    position: absolute;
+    left: 1180px;
+    width: 350px;
+    height: 300px;
+}
+
+.san {
+    color: white;
+    position: absolute;
+    top: 3200px;
+    font-size: 20px;
+    left: 1200px;
+}
+
+.paris {
+    position: absolute;
+    top: 3260px;
+    left: 1180px;
+    width: 350px;
+    height: 290px;
+}
+
+.par {
+    color: white;
+    position: absolute;
+    top: 3500px;
+    font-size: 20px;
+    left: 1215px;
+}
+
+.black {
+    width: 1500px;
+    height: 300px;
+    color: white;
+    background-color: gray;
+}
+
+.black:hover {
+    background-color: black;
+}
+
+input.name {
+    width: 1480px;
+    height: 35px;
+    margin-left: 25px;
+}
+
+#org {
+    background-color: #f44336;
+    color: white;
+    margin-left: 25px;
+}
+
+#org:hover {
+    color: black;
+    background-color: gray;
+}
+
+#heading {
+    padding-left: 1px;
+    padding-top: 15px;
+    margin-left: -35px;
+    font-size: 30px;
+}
+
+#par2 {
+    padding-left: 1px;
+    padding-top: 15px;
+    margin-left: 25px;
+}
+
+#label {
+    padding-left: 1px;
+    padding-top: 15px;
+    margin-left: 25px;
+}
+
+#heading2 {
+    padding-left: 1px;
+    padding-top: 15px;
+    margin-left: -35px;
+    font-size: 30px;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 400;
+    color: rgb(49, 49, 49);
+}
+
+#par3 {
+    padding-left: 1px;
+    padding-top: 15px;
+    margin-left: 25px;
+}
+
+input.same {
+    width: 1480px;
+    height: 50px;
+    margin-left: 25px;
+    border: rgb(45, 45, 45);
+}
+
+#lastbutton {
+    color: white;
+    background-color: black;
+    width: 170px;
+    height: 45px;
+    margin-left: 25px;
+    text-align: center;
+}
+
+.icon {
+
+    position: absolute;
+    left: 30px;
+    display: inline;
+    color: rgb(34, 34, 34);
+
+}
+
+#lastbutton:hover {
+    color: black;
+    background-color: rgb(199, 196, 196);
+
+}
+
+.end {
+    width: 1500px;
+    height: 300px;
+    background-color: black;
+}
+
+.last {
+    text-align: center;
+    color: white;
+    font-size: 20px;
+    padding-top: 35px;
+}
+
+#endforms {
+    color: white;
+    font-size: 24px;
+    padding-top: 16px;
+    text-align: center;
+}
+
+a {
+    color: white;
+}
+
+#old1,
+#old2,
+#old3,
+#old4 {
+    width: 20px;
+    height: 20px;
+
+}
+main{
+    display: flexbox;
+}
